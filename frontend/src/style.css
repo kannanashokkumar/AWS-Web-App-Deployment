@@ -1,0 +1,31 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Inter, Arial, sans-serif; background: #f4f6fb; color: #172033; }
+.container { width: min(1050px, 92%); margin: 48px auto; }
+header { margin-bottom: 28px; }
+.eyebrow { color: #5267c9; font-size: 12px; font-weight: 700; letter-spacing: 1.5px; }
+h1 { margin: 8px 0; font-size: clamp(30px, 5vw, 42px); }
+.sub, .list-heading p { color: #667085; margin: 6px 0; }
+.panel, .list-section { background: white; border: 1px solid #e5e9f2; border-radius: 14px; padding: 24px; margin-bottom: 22px; box-shadow: 0 5px 20px #1b2b4a08; }
+h2 { margin: 0 0 18px; font-size: 20px; }
+form { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; align-items: end; }
+label { display: grid; gap: 7px; color: #475467; font-size: 13px; font-weight: 600; }
+input { width: 100%; border: 1px solid #d5dbe7; border-radius: 8px; padding: 11px 12px; font: inherit; outline: none; }
+input:focus { border-color: #5267c9; box-shadow: 0 0 0 3px #5267c91a; }
+.actions { display: flex; gap: 8px; }
+button { border: 0; border-radius: 8px; padding: 11px 16px; background: #465dc4; color: white; font-weight: 650; cursor: pointer; }
+button:hover { filter: brightness(.95); }
+.secondary { background: #edf0f7; color: #344054; }
+.danger { background: #fff0f0; color: #b42318; }
+.message { padding: 12px 15px; margin-bottom: 18px; border-radius: 8px; background: #eef3ff; color: #344a9a; }
+.list-heading { display: flex; justify-content: space-between; align-items: center; gap: 15px; margin-bottom: 18px; }
+.list-heading h2 { margin-bottom: 3px; }
+.search { max-width: 260px; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; text-align: left; }
+th, td { padding: 13px 12px; border-bottom: 1px solid #edf0f5; font-size: 14px; }
+th { color: #667085; font-size: 12px; text-transform: uppercase; letter-spacing: .5px; }
+.row-actions { white-space: nowrap; display: flex; gap: 7px; }
+.small { padding: 7px 10px; font-size: 12px; }
+.empty { color: #667085; padding: 12px 0; }
+footer { text-align: center; color: #98a2b3; font-size: 12px; padding: 20px; }
+@media (max-width: 700px) { .container { margin: 28px auto; } form { grid-template-columns: 1fr; } .list-heading { align-items: stretch; flex-direction: column; } .search { max-width: none; } .panel, .list-section { padding: 18px; } }
